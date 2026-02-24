@@ -1,0 +1,59 @@
+theme: jekyll-theme-chirpy
+
+title: The Frontier
+tagline: Daily curated AI engineering links
+description: >-
+  A daily newsletter of curated links covering bleeding-edge AI engineering —
+  security, burnout, data, failures, architecture, infrastructure, tools, and techniques.
+  For senior engineers running AI-heavy workflows in production.
+
+url: ""
+baseurl: "/ai-newsletter"
+
+github:
+  username: joe-hostaway
+
+social:
+  name: joe-hostaway
+  links:
+    - https://github.com/joe-hostaway
+
+timezone: UTC
+
+lang: en
+
+theme_mode: # [light | dark]
+
+paginate: 10
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      comments: false
+      toc: true
+      pin: false
+
+sass:
+  style: compressed
+
+compress_html:
+  clippings: all
+  comments: all
+  endings: all
+  profile: false
+  blanklines: false
+  ignore:
+    envs: [development]
+
+exclude:
+  - "*.gem"
+  - "*.gemspec"
+  - docs
+  - tools
+  - README.md
+  - LICENSE
+  - "*.config.js"
+  - package*.json
